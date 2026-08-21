@@ -54,7 +54,7 @@ public verification. Each phase leaves the repository runnable.
 - [x] Task 8: Add README, failure playbook, contribution/security docs, CI,
   changelog, and release notes.
 - [x] Task 9: Review all code, run release gate, and repair findings.
-- [ ] Task 10: Merge to main, create public repository, push, verify CI, tag and
+- [x] Task 10: Merge to main, create public repository, push, verify CI, tag and
   Release, then send Gmail notification.
 
 ## Risks and Mitigations

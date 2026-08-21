@@ -84,8 +84,8 @@
 
 **Acceptance criteria:**
 
-- [ ] `main`, CI, `v0.1.0`, Release asset, contributors, and public URLs verify online.
-- [ ] Gmail is sent to the authenticated account only after all preceding checks pass.
+- [x] `main`, CI, `v0.1.0`, Release asset, contributors, and public URLs verify online.
+- [x] Gmail is sent to the authenticated account only after all preceding checks pass.
 
 **Verification:** GitHub repository/Actions/Release reads and Gmail sent confirmation.
 
