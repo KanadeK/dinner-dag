@@ -44,8 +44,8 @@
 
 **Acceptance criteria:**
 
-- [ ] Text, JSON, SVG, and HTML represent the same plan.
-- [ ] External strings cannot inject markup.
+- [x] Text, JSON, SVG, and HTML represent the same plan.
+- [x] External strings cannot inject markup.
 
 **Verification:** `node --test test/render.test.js`
 
@@ -57,8 +57,8 @@
 
 **Acceptance criteria:**
 
-- [ ] `check`, `plan`, help, version, output, and documented exit codes work.
-- [ ] CLI never executes input content or silently replaces the input.
+- [x] `check`, `plan`, help, version, output, and documented exit codes work.
+- [x] CLI never executes input content or silently replaces the input.
 
 **Verification:** `node --test test/cli.test.js`
 

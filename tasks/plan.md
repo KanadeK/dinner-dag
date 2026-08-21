@@ -39,14 +39,14 @@ public verification. Each phase leaves the repository runnable.
 
 ### Phase 3: User-facing outputs
 
-- [ ] Task 5: Test and implement text/JSON/SVG/HTML renderers.
-- [ ] Task 6: Test and implement CLI commands and stable exit codes.
+- [x] Task 5: Test and implement text/JSON/SVG/HTML renderers.
+- [x] Task 6: Test and implement CLI commands and stable exit codes.
 
 ### Checkpoint: End to end
 
 - [ ] A real command generates each format from both examples.
-- [ ] Rendered user strings are escaped.
-- [ ] Error paths preserve actionable messages.
+- [x] Rendered user strings are escaped.
+- [x] Error paths preserve actionable messages.
 
 ### Phase 4: Release closure
 
