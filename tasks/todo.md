@@ -18,7 +18,7 @@
 **Acceptance criteria:**
 
 - [x] Valid input is normalized once.
-- [ ] Duplicates, missing references, cycles, limits, and over-capacity demand have stable errors.
+- [x] Duplicates, missing references, cycles, limits, and over-capacity demand have stable errors.
 
 **Verification:** `node --test test/validate.test.js`
 
@@ -30,9 +30,9 @@
 
 **Acceptance criteria:**
 
-- [ ] Dependencies and capacities are respected.
-- [ ] Ready-step priority and resource shifts are deterministic and explained.
-- [ ] Excess waits are reported.
+- [x] Dependencies and capacities are respected.
+- [x] Ready-step priority and resource shifts are deterministic and explained.
+- [x] Excess waits are reported.
 
 **Verification:** `node --test test/schedule.test.js`
 

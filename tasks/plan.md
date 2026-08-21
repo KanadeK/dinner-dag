@@ -28,14 +28,14 @@ public verification. Each phase leaves the repository runnable.
 
 ### Phase 2: Scheduling engine
 
-- [ ] Task 3: Add failing dependency/resource scheduling tests.
-- [ ] Task 4: Implement deterministic latest-fit scheduling and findings.
+- [x] Task 3: Add failing dependency/resource scheduling tests.
+- [x] Task 4: Implement deterministic latest-fit scheduling and findings.
 
 ### Checkpoint: Engine
 
-- [ ] Dependencies and capacities hold for every generated minute.
-- [ ] Passive and hands-on work overlap in the example.
-- [ ] Repeated runs are byte-for-byte deterministic.
+- [x] Dependencies and capacities hold for every generated minute.
+- [x] Passive and hands-on work overlap in the example.
+- [x] Repeated runs are byte-for-byte deterministic.
 
 ### Phase 3: User-facing outputs
 
