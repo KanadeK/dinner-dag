@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="652" viewBox="0 0 1200 652" role="img" aria-labelledby="title description">
+<title id="title">Dinner DAG timeline for Sunday roast for four</title>
+<desc id="description">11 cooking steps scheduled to serve at 19:00</desc>
+<style>
+.background{fill:#fffaf3}.title{font:700 28px system-ui,sans-serif;fill:#241b16}.meta{font:15px system-ui,sans-serif;fill:#6b5b50}.row-label{font:14px system-ui,sans-serif;fill:#352a23}.bar-label{font:700 12px system-ui,sans-serif;fill:#17120f}.axis{stroke:#c9b9ab;stroke-width:1}.serve{stroke:#dc2626;stroke-width:2}
+</style>
+<rect class="background" width="1200" height="652"/>
+<text x="20" y="42" class="title">Sunday roast for four</text>
+<text x="20" y="70" class="meta">Start 16:55 · Serve 19:00 · 87 min parallelized</text>
+<line x1="320" y1="96" x2="1140" y2="96" class="axis"/>
+<text x="320" y="88" class="meta">16:55</text>
+<text x="1140" y="88" text-anchor="end" class="meta">19:00</text>
+<text x="20" y="143" class="row-label">Kitchen: Preheat the oven</text><rect x="320" y="125" width="65.6" height="28" rx="6" fill="#f97316"><title>16:55-17:05 | cook</title></rect><text x="328" y="144" class="bar-label">10m</text>
+<text x="20" y="185" class="row-label">Roast chicken: Season and truss the chicken</text><rect x="385.6" y="167" width="98.4" height="28" rx="6" fill="#0ea5e9"><title>17:05-17:20 | cook</title></rect><text x="393.6" y="186" class="bar-label">15m</text>
+<text x="20" y="227" class="row-label">Roast chicken: Roast the chicken</text><rect x="484" y="209" width="393.6" height="28" rx="6" fill="#0ea5e9"><title>17:20-18:20 | oven</title></rect><text x="492" y="228" class="bar-label">60m</text>
+<text x="20" y="269" class="row-label">Mashed potatoes: Peel and cut potatoes</text><rect x="700.48" y="251" width="98.4" height="28" rx="6" fill="#22c55e"><title>17:53-18:08 | cook</title></rect><text x="708.48" y="270" class="bar-label">15m</text>
+<text x="20" y="311" class="row-label">Mashed potatoes: Boil potatoes</text><rect x="798.88" y="293" width="164" height="28" rx="6" fill="#22c55e"><title>18:08-18:33 | burner</title></rect><text x="806.88" y="312" class="bar-label">25m</text>
+<text x="20" y="353" class="row-label">Roast carrots: Peel and season carrots</text><rect x="812" y="335" width="65.6" height="28" rx="6" fill="#a855f7"><title>18:10-18:20 | cook</title></rect><text x="820" y="354" class="bar-label">10m</text>
+<text x="20" y="395" class="row-label">Roast carrots: Roast carrots</text><rect x="877.6" y="377" width="229.6" height="28" rx="6" fill="#a855f7"><title>18:20-18:55 | oven</title></rect><text x="885.6" y="396" class="bar-label">35m</text>
+<text x="20" y="437" class="row-label">Mashed potatoes: Drain and mash potatoes</text><rect x="962.88" y="419" width="65.6" height="28" rx="6" fill="#22c55e"><title>18:33-18:43 | cook</title></rect><text x="970.88" y="438" class="bar-label">10m</text>
+<text x="20" y="479" class="row-label">Roast chicken: Rest the chicken</text><rect x="1008.8" y="461" width="98.4" height="28" rx="6" fill="#0ea5e9"><title>18:40-18:55 | no constrained resource</title></rect><text x="1016.8" y="480" class="bar-label">15m</text>
+<text x="20" y="521" class="row-label">Gravy: Make pan gravy</text><rect x="1028.48" y="503" width="78.72" height="28" rx="6" fill="#eab308"><title>18:43-18:55 | cook, burner</title></rect><text x="1036.48" y="522" class="bar-label">12m</text>
+<text x="20" y="563" class="row-label">Service: Carve and plate dinner</text><rect x="1107.2" y="545" width="32.8" height="28" rx="6" fill="#ec4899"><title>18:55-19:00 | cook</title></rect><text x="1045" y="564" class="bar-label">5m</text>
+<line x1="1140" y1="96" x2="1140" y2="614" class="serve"/>
+<text x="20" y="628" class="meta">No wait tolerances exceeded.</text>
+</svg>

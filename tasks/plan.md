@@ -44,16 +44,16 @@ public verification. Each phase leaves the repository runnable.
 
 ### Checkpoint: End to end
 
-- [ ] A real command generates each format from both examples.
+- [x] A real command generates each format from both examples.
 - [x] Rendered user strings are escaped.
 - [x] Error paths preserve actionable messages.
 
 ### Phase 4: Release closure
 
-- [ ] Task 7: Add recurring lint, smoke, build, packaging, and verify scripts.
-- [ ] Task 8: Add README, failure playbook, contribution/security docs, CI,
+- [x] Task 7: Add recurring lint, smoke, build, packaging, and verify scripts.
+- [x] Task 8: Add README, failure playbook, contribution/security docs, CI,
   changelog, and release notes.
-- [ ] Task 9: Review all code, run release gate, and repair findings.
+- [x] Task 9: Review all code, run release gate, and repair findings.
 - [ ] Task 10: Merge to main, create public repository, push, verify CI, tag and
   Release, then send Gmail notification.
 

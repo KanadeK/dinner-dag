@@ -82,7 +82,7 @@ bin/                 executable entry point
 src/                 validation, graph/scheduler, rendering, CLI orchestration
 test/                unit, integration, and CLI end-to-end tests
 schema/              versioned public JSON Schema
-examples/            realistic inputs and generated outputs
+examples/            realistic external input plans
 docs/                research, architecture, ADRs, and repair playbook
 scripts/             recurring lint, demo-build, and verification entry points
 tasks/               implementation plan and completion checklist

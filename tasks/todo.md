@@ -70,9 +70,9 @@
 
 **Acceptance criteria:**
 
-- [ ] `npm run verify` covers lint, tests, coverage, smoke, build, and pack dry run.
-- [ ] Installed tarball completes a temporary-directory smoke test.
-- [ ] README, repair playbook, CI, changelog, and release notes are complete.
+- [x] `npm run verify` covers lint, tests, coverage, smoke, build, and pack dry run.
+- [x] Installed tarball completes a temporary-directory smoke test.
+- [x] README, repair playbook, CI, changelog, and release notes are complete.
 
 **Verification:** `npm run verify`
 

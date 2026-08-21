@@ -23,6 +23,7 @@
     "test:validate": "node --test test/validate.test.js",
     "coverage": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js",
     "lint": "node scripts/lint.mjs",
+    "audit": "npm audit --audit-level=high",
     "smoke": "node scripts/smoke.mjs",
     "build": "node scripts/build-demo.mjs",
     "package": "node scripts/package.mjs",
