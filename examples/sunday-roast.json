@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/dinner-dag.schema.json",
+  "schemaVersion": "1.0",
+  "name": "Sunday roast for four",
+  "serveAt": "19:00",
+  "resources": [
+    { "id": "cook", "label": "Hands-on cook", "capacity": 1 },
+    { "id": "oven", "label": "Oven shelf", "capacity": 1 },
+    { "id": "burner", "label": "Stove burner", "capacity": 2 }
+  ],
+  "tasks": [
+    {
+      "id": "preheat-oven",
+      "dish": "Kitchen",
+      "label": "Preheat the oven",
+      "durationMinutes": 10,
+      "resources": { "cook": 1 }
+    },
+    {
+      "id": "season-chicken",
+      "dish": "Roast chicken",
+      "label": "Season and truss the chicken",
+      "durationMinutes": 15,
+      "resources": { "cook": 1 }
+    },
+    {
+      "id": "roast-chicken",
+      "dish": "Roast chicken",
+      "label": "Roast the chicken",
+      "durationMinutes": 60,
+      "dependsOn": ["preheat-oven", "season-chicken"],
+      "resources": { "oven": 1 }
+    },
+    {
+      "id": "rest-chicken",
+      "dish": "Roast chicken",
+      "label": "Rest the chicken",
+      "durationMinutes": 15,
+      "dependsOn": ["roast-chicken"]
+    },
+    {
+      "id": "prep-potatoes",
+      "dish": "Mashed potatoes",
+      "label": "Peel and cut potatoes",
+      "durationMinutes": 15,
+      "resources": { "cook": 1 }
+    },
+    {
+      "id": "boil-potatoes",
+      "dish": "Mashed potatoes",
+      "label": "Boil potatoes",
+      "durationMinutes": 25,
+      "dependsOn": ["prep-potatoes"],
+      "resources": { "burner": 1 }
+    },
+    {
+      "id": "mash-potatoes",
+      "dish": "Mashed potatoes",
+      "label": "Drain and mash potatoes",
+      "durationMinutes": 10,
+      "dependsOn": ["boil-potatoes"],
+      "resources": { "cook": 1 },
+      "maxWaitMinutes": 12
+    },
+    {
+      "id": "prep-carrots",
+      "dish": "Roast carrots",
+      "label": "Peel and season carrots",
+      "durationMinutes": 10,
+      "resources": { "cook": 1 }
+    },
+    {
+      "id": "roast-carrots",
+      "dish": "Roast carrots",
+      "label": "Roast carrots",
+      "durationMinutes": 35,
+      "dependsOn": ["preheat-oven", "prep-carrots"],
+      "resources": { "oven": 1 },
+      "maxWaitMinutes": 10
+    },
+    {
+      "id": "make-gravy",
+      "dish": "Gravy",
+      "label": "Make pan gravy",
+      "durationMinutes": 12,
+      "dependsOn": ["roast-chicken"],
+      "resources": { "cook": 1, "burner": 1 },
+      "maxWaitMinutes": 8
+    },
+    {
+      "id": "plate-dinner",
+      "dish": "Service",
+      "label": "Carve and plate dinner",
+      "durationMinutes": 5,
+      "dependsOn": [
+        "rest-chicken",
+        "mash-potatoes",
+        "roast-carrots",
+        "make-gravy"
+      ],
+      "resources": { "cook": 1 }
+    }
+  ]
+}

@@ -18,13 +18,13 @@ public verification. Each phase leaves the repository runnable.
 
 ### Phase 1: Foundation and contract
 
-- [ ] Task 1: Add package metadata, schema, examples, and validation tests.
-- [ ] Task 2: Implement boundary validation until focused tests pass.
+- [x] Task 1: Add package metadata, schema, examples, and validation tests.
+- [x] Task 2: Implement boundary validation until focused tests pass.
 
 ### Checkpoint: Contract
 
-- [ ] Invalid IDs, references, cycles, limits, and demands fail predictably.
-- [ ] Example inputs validate without implementation-only defaults.
+- [x] Invalid IDs, references, cycles, limits, and demands fail predictably.
+- [x] Example inputs validate without implementation-only defaults.
 
 ### Phase 2: Scheduling engine
 

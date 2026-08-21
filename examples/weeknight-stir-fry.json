@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/dinner-dag.schema.json",
+  "schemaVersion": "1.0",
+  "name": "Weeknight tofu stir-fry",
+  "serveAt": "18:30",
+  "resources": [
+    { "id": "cook", "label": "Hands-on cook", "capacity": 1 },
+    { "id": "wok", "label": "Wok", "capacity": 1 },
+    { "id": "pot", "label": "Saucepan", "capacity": 1 }
+  ],
+  "tasks": [
+    {
+      "id": "start-rice",
+      "dish": "Rice",
+      "label": "Rinse rice and bring to a simmer",
+      "durationMinutes": 8,
+      "resources": { "cook": 1, "pot": 1 }
+    },
+    {
+      "id": "steam-rice",
+      "dish": "Rice",
+      "label": "Steam rice",
+      "durationMinutes": 18,
+      "dependsOn": ["start-rice"],
+      "resources": { "pot": 1 },
+      "maxWaitMinutes": 15
+    },
+    {
+      "id": "mix-sauce",
+      "dish": "Stir-fry",
+      "label": "Mix the sauce",
+      "durationMinutes": 5,
+      "resources": { "cook": 1 }
+    },
+    {
+      "id": "prep-tofu",
+      "dish": "Stir-fry",
+      "label": "Cube tofu and slice vegetables",
+      "durationMinutes": 15,
+      "resources": { "cook": 1 }
+    },
+    {
+      "id": "stir-fry",
+      "dish": "Stir-fry",
+      "label": "Stir-fry tofu and vegetables",
+      "durationMinutes": 10,
+      "dependsOn": ["mix-sauce", "prep-tofu"],
+      "resources": { "cook": 1, "wok": 1 },
+      "maxWaitMinutes": 3
+    },
+    {
+      "id": "plate-meal",
+      "dish": "Service",
+      "label": "Plate rice and stir-fry",
+      "durationMinutes": 3,
+      "dependsOn": ["steam-rice", "stir-fry"],
+      "resources": { "cook": 1 }
+    }
+  ]
+}

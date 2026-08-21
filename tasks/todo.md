@@ -4,8 +4,8 @@
 
 **Acceptance criteria:**
 
-- [ ] Public schema represents resources, tasks, dependencies, waits, and serve time.
-- [ ] Two realistic examples are valid external inputs.
+- [x] Public schema represents resources, tasks, dependencies, waits, and serve time.
+- [x] Two realistic examples are valid external inputs.
 
 **Verification:** `node --test test/validate.test.js`
 
@@ -17,7 +17,7 @@
 
 **Acceptance criteria:**
 
-- [ ] Valid input is normalized once.
+- [x] Valid input is normalized once.
 - [ ] Duplicates, missing references, cycles, limits, and over-capacity demand have stable errors.
 
 **Verification:** `node --test test/validate.test.js`

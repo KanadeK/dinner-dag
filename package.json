@@ -1,0 +1,55 @@
+{
+  "name": "dinner-dag",
+  "version": "0.1.0",
+  "description": "Compile multi-dish recipes into a conflict-aware cooking timeline.",
+  "type": "module",
+  "bin": {
+    "dinner-dag": "bin/dinner-dag.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "schema",
+    "examples",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:validate": "node --test test/validate.test.js",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js",
+    "lint": "node scripts/lint.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "build": "node scripts/build-demo.mjs",
+    "package": "node scripts/package.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@11.16.0",
+  "keywords": [
+    "cooking",
+    "timeline",
+    "scheduler",
+    "recipe",
+    "dag",
+    "cli",
+    "resource-constrained-scheduling"
+  ],
+  "author": "KanadeK",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KanadeK/dinner-dag.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KanadeK/dinner-dag/issues"
+  },
+  "homepage": "https://github.com/KanadeK/dinner-dag#readme"
+}
