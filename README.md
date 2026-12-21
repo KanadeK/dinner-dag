@@ -3,7 +3,7 @@
 **Compile several dishes into one conflict-aware cooking timeline.**
 
 [![CI](https://github.com/KanadeK/dinner-dag/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/dinner-dag/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-7c3aed.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Zero dependencies](https://img.shields.io/badge/runtime_dependencies-0-0f766e.svg)](package.json)
 
 Dinner DAG works backward from serving time. It understands step dependencies
